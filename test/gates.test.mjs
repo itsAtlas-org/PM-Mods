@@ -18,6 +18,20 @@ const mutated = (file, text, from, to) => {
   return workflowProblems(file, text.replace(from, to)).join("\n");
 };
 
+/**
+ * The `owner/action@<sha> # vX.Y.Z` a workflow pins today. The cases below take their pins from the workflows
+ * themselves, so a version bump (Dependabot's, usually) needs no edit here: a hard-coded old pin is simply
+ * absent from the bumped workflow, and the case then fails on its anchor, not on the gate.
+ */
+const pin = (text, action) => {
+  const pins = new Set(findUses(text).filter((u) => u.ref.startsWith(`${action}@`)).map((u) => `${u.ref} ${u.comment}`));
+  assert.equal(pins.size, 1, `${action} must be pinned at exactly one version in the workflow`);
+  return [...pins][0];
+};
+const SETUP_NODE = pin(publish, "actions/setup-node");
+const SETUP_PYTHON = pin(dryRun, "actions/setup-python");
+const CHECKOUT = pin(publish, "actions/checkout");
+
 test("the shipped workflows pass their own gates", () => {
   assert.deepEqual(workflowProblems("publish.yml", publish), []);
   assert.deepEqual(workflowProblems("dry-run.yml", dryRun), []);
@@ -41,10 +55,10 @@ test("the pin reader finds every uses: and holds each to a SHA plus a comment", 
 
 const PUBLISH_ENV = "        env:\n          GH_TOKEN: ${{ github.token }}\n        run: node scripts/publish.mjs signed";
 const LIVE_ENV = "        env:\n          GH_TOKEN: ${{ github.token }}\n        run: node scripts/live-index.mjs";
-const SIGN_USES = "      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2";
+const SIGN_USES = `      - uses: ${pin(publish, "actions/download-artifact")}`;
 const cases = [
-  ["a tag instead of a SHA", "publish.yml", publish, "actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0", "actions/setup-node@v7", /tag or branch/],
-  ["a pin without its version comment", "dry-run.yml", dryRun, "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0", "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0", /comment/],
+  ["a tag instead of a SHA", "publish.yml", publish, SETUP_NODE, "actions/setup-node@v7", /tag or branch/],
+  ["a pin without its version comment", "dry-run.yml", dryRun, SETUP_PYTHON, SETUP_PYTHON.split(" #")[0], /comment/],
   ["pull_request_target", "dry-run.yml", dryRun, "on:\n  pull_request:\n", "on:\n  pull_request:\n  pull_request_target:\n", /never used here|triggers are/],
   ["workflow_run", "publish.yml", publish, "  workflow_dispatch:\n    inputs:", "  workflow_run:\n  workflow_dispatch:\n    inputs:", /never used here/],
   ["a secret in the dry run", "dry-run.yml", dryRun, "          BASE_SHA: ${{ github.event.pull_request.base.sha }}", "          BASE_SHA: ${{ github.event.pull_request.base.sha }}\n          X: ${{ secrets.ATLAS_MOD_SIGNING_KEY }}", /secrets are referenced only/],
@@ -69,8 +83,8 @@ const cases = [
   ["an expression inside a multi-line run", "publish.yml", publish, '            node scripts/sign.mjs --key-check-only', '            node scripts/sign.mjs --key-check-only ${{ inputs.key_check_only }}', /no \$\{\{ \}\} in a run/],
   ["npm in the sign job", "publish.yml", publish, "        run: node --version && gh --version", "        run: npm ci && node --version", /runs no npm/],
   ["the source checkout in the sign job", "publish.yml", publish, "        run: node scripts/publish.mjs signed", "        run: node src/scripts/pack-mod.mjs", /runs no npm/],
-  ["setup-node in the sign job", "publish.yml", publish, SIGN_USES, `${SIGN_USES}\n      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0`, /may use only/],
-  ["a repository checkout in the sign job", "publish.yml", publish, "      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1\n        with:\n          persist-credentials: false\n      # Outside the checkout", "      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1\n        with:\n          repository: acme/other\n          persist-credentials: false\n      # Outside the checkout", /this repo only/],
+  ["setup-node in the sign job", "publish.yml", publish, SIGN_USES, `${SIGN_USES}\n      - uses: ${SETUP_NODE}`, /may use only/],
+  ["a repository checkout in the sign job", "publish.yml", publish, `      - uses: ${CHECKOUT}\n        with:\n          persist-credentials: false\n      # Outside the checkout`, `      - uses: ${CHECKOUT}\n        with:\n          repository: acme/other\n          persist-credentials: false\n      # Outside the checkout`, /this repo only/],
   ["a checkout that keeps its credentials", "dry-run.yml", dryRun, "          fetch-depth: 0\n          persist-credentials: false", "          fetch-depth: 0", /persist-credentials/],
   ["a sign job with no main-tip check", "publish.yml", publish, "      - name: Refuse a commit that is not the tip of main\n", "      - name: Something else\n", /must have the step "Refuse a commit/],
   ["a main-tip check that never compares", "publish.yml", publish, '          if [ "$tip" != "$RUN_SHA" ]; then', '          if [ "$tip" = "" ]; then', /must compare github\.sha/],
