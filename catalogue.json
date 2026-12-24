@@ -24,6 +24,17 @@
       "licence": "AGPL-3.0-or-later"
     },
     {
+      "id": "atlas.map",
+      "version": "1.1.2",
+      "tier": "first",
+      "author": "Atlas",
+      "repo": "itsAtlas-org/Personal-Manager",
+      "commit": "3a5cecf4ca1f2e335a452b3b0dd22a4171074d04",
+      "path": "mods/atlas.map",
+      "unsignedSha256": "a412f74fcbf43b6ae630e3fdb46b362dea24515d96fba958e51b957fdad5f863",
+      "licence": "AGPL-3.0-or-later"
+    },
+    {
       "id": "atlas.pinboard",
       "version": "1.0.1",
       "tier": "first",
@@ -65,6 +76,17 @@
       "commit": "1196e348aff79ea9e8fe8c601d9a7440adeeb208",
       "path": "mods/atlas.pinboard",
       "unsignedSha256": "766620813e522b37c54dea92e6f23129c4c5f2232043655e8df085d7742f994d",
+      "licence": "AGPL-3.0-or-later"
+    },
+    {
+      "id": "atlas.pinboard",
+      "version": "1.0.5",
+      "tier": "first",
+      "author": "Atlas",
+      "repo": "itsAtlas-org/Personal-Manager",
+      "commit": "3a5cecf4ca1f2e335a452b3b0dd22a4171074d04",
+      "path": "mods/atlas.pinboard",
+      "unsignedSha256": "01ab57412b05c6116b9b4ff025d4262e80c35430924925f1e510527e0c2cf027",
       "licence": "AGPL-3.0-or-later"
     }
   ]
