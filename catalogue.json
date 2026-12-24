@@ -55,6 +55,17 @@
       "path": "mods/atlas.pinboard",
       "unsignedSha256": "781f1181a72c4470117665b20a3336b32828a6c555aae9039fb4c80955bcc509",
       "licence": "AGPL-3.0-or-later"
+    },
+    {
+      "id": "atlas.pinboard",
+      "version": "1.0.4",
+      "tier": "first",
+      "author": "Atlas",
+      "repo": "itsAtlas-org/Personal-Manager",
+      "commit": "1196e348aff79ea9e8fe8c601d9a7440adeeb208",
+      "path": "mods/atlas.pinboard",
+      "unsignedSha256": "766620813e522b37c54dea92e6f23129c4c5f2232043655e8df085d7742f994d",
+      "licence": "AGPL-3.0-or-later"
     }
   ]
 }
