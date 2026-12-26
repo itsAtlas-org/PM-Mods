@@ -35,6 +35,17 @@
       "licence": "AGPL-3.0-or-later"
     },
     {
+      "id": "atlas.news",
+      "version": "1.0.0",
+      "tier": "first",
+      "author": "Atlas",
+      "repo": "itsAtlas-org/Personal-Manager",
+      "commit": "b916bf02c5cd796643eff2eb3ef0dff787085ce0",
+      "path": "mods/atlas.news",
+      "unsignedSha256": "4f99216e4d471954e8b2102ee15f6c999b6cd3c13039ddd07e63bdca642efbac",
+      "licence": "AGPL-3.0-or-later"
+    },
+    {
       "id": "atlas.pinboard",
       "version": "1.0.1",
       "tier": "first",
