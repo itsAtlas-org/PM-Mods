@@ -64,6 +64,8 @@ export const PERMISSIONS = [
   "ai",
   "internet",
   "links",
+  "map.tiles",
+  "people.places",
 ];
 export const PACKAGE_COMMENT_KEYS = [
   "pmmod",
