@@ -46,6 +46,17 @@
       "licence": "AGPL-3.0-or-later"
     },
     {
+      "id": "atlas.news",
+      "version": "1.0.1",
+      "tier": "first",
+      "author": "Atlas",
+      "repo": "itsAtlas-org/Personal-Manager",
+      "commit": "f5af46d7831e0515b9eb3ac33451336c02de8eff",
+      "path": "mods/atlas.news",
+      "unsignedSha256": "e3a5a19b90489522062102e4e22abaa92dd0fe910d4ffa2d1cecf524fcf2978c",
+      "licence": "AGPL-3.0-or-later"
+    },
+    {
       "id": "atlas.pinboard",
       "version": "1.0.1",
       "tier": "first",
@@ -109,6 +120,17 @@
       "commit": "71f4ae099dd75c717a04746cef51b0c9708b6002",
       "path": "mods/atlas.pinboard",
       "unsignedSha256": "19f4aa0562107ae4ff3f29b7f0aca48ba78aa06defc8b5fe9e4ff90076481b89",
+      "licence": "AGPL-3.0-or-later"
+    },
+    {
+      "id": "atlas.world-map",
+      "version": "1.2.1",
+      "tier": "first",
+      "author": "Atlas",
+      "repo": "itsAtlas-org/Personal-Manager",
+      "commit": "f5af46d7831e0515b9eb3ac33451336c02de8eff",
+      "path": "mods/atlas.world-map",
+      "unsignedSha256": "2005bbfb18bff21b62a2e05c955e8d23dffb32f4280e4458ba1bb1e1ca6339d7",
       "licence": "AGPL-3.0-or-later"
     }
   ]
