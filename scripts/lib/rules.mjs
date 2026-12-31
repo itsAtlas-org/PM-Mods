@@ -66,6 +66,9 @@ export const PERMISSIONS = [
   "links",
   "map.tiles",
   "people.places",
+  "calendar.pick",
+  "calendar.sync",
+  "voice.words",
 ];
 export const PACKAGE_COMMENT_KEYS = [
   "pmmod",
