@@ -13,6 +13,17 @@
       "licence": "AGPL-3.0-or-later"
     },
     {
+      "id": "atlas.finances",
+      "version": "1.3.3",
+      "tier": "first",
+      "author": "Atlas",
+      "repo": "itsAtlas-org/Personal-Manager",
+      "commit": "a75395685309aee0ee391bbb292e8335cf3cf8b0",
+      "path": "mods/atlas.finances",
+      "unsignedSha256": "929fcc65125a0c9eeff622d014255e9b9552b752800d4f2b497d68f3b3593c15",
+      "licence": "AGPL-3.0-or-later"
+    },
+    {
       "id": "atlas.map",
       "version": "1.1.0",
       "tier": "first",
@@ -57,6 +68,17 @@
       "licence": "AGPL-3.0-or-later"
     },
     {
+      "id": "atlas.map",
+      "version": "1.3.1",
+      "tier": "first",
+      "author": "Atlas",
+      "repo": "itsAtlas-org/Personal-Manager",
+      "commit": "a75395685309aee0ee391bbb292e8335cf3cf8b0",
+      "path": "mods/atlas.map",
+      "unsignedSha256": "4bde99e76ff9ef5c4970341cf47cc4e44734ad6a8438cd663612318f518a415e",
+      "licence": "AGPL-3.0-or-later"
+    },
+    {
       "id": "atlas.meetings",
       "version": "1.1.1",
       "tier": "first",
@@ -65,6 +87,17 @@
       "commit": "2fce6cf6a289d74b92c79dce269182082f6b8b4b",
       "path": "mods/atlas.meetings",
       "unsignedSha256": "91842619f94fb59cb149c51443e5c906ada8201adeca3a50a1f688e8ba71267e",
+      "licence": "AGPL-3.0-or-later"
+    },
+    {
+      "id": "atlas.meetings",
+      "version": "1.2.0",
+      "tier": "first",
+      "author": "Atlas",
+      "repo": "itsAtlas-org/Personal-Manager",
+      "commit": "a75395685309aee0ee391bbb292e8335cf3cf8b0",
+      "path": "mods/atlas.meetings",
+      "unsignedSha256": "3ef504e89c37f8d5cac53685dc896b11c7629fac4b25cfa9402cbff6e17af5ca",
       "licence": "AGPL-3.0-or-later"
     },
     {
@@ -98,6 +131,28 @@
       "commit": "2fce6cf6a289d74b92c79dce269182082f6b8b4b",
       "path": "mods/atlas.news",
       "unsignedSha256": "36d7a77cc04b326ceb094d24f7fa1dd0fbd7f4692be630994f7cf48ddbf27d29",
+      "licence": "AGPL-3.0-or-later"
+    },
+    {
+      "id": "atlas.news",
+      "version": "1.4.2",
+      "tier": "first",
+      "author": "Atlas",
+      "repo": "itsAtlas-org/Personal-Manager",
+      "commit": "a75395685309aee0ee391bbb292e8335cf3cf8b0",
+      "path": "mods/atlas.news",
+      "unsignedSha256": "2c06a93f19ac1481af6cead13b75bb9573d2dbc8b7f50c8c252f4277ee53e214",
+      "licence": "AGPL-3.0-or-later"
+    },
+    {
+      "id": "atlas.people-map",
+      "version": "1.0.0",
+      "tier": "first",
+      "author": "Atlas",
+      "repo": "itsAtlas-org/Personal-Manager",
+      "commit": "a75395685309aee0ee391bbb292e8335cf3cf8b0",
+      "path": "mods/atlas.people-map",
+      "unsignedSha256": "2e0433491b8f64491adec3ce14ed7eb0929557d8eff1bb7043f84e746f80e5e3",
       "licence": "AGPL-3.0-or-later"
     },
     {
@@ -178,6 +233,17 @@
       "licence": "AGPL-3.0-or-later"
     },
     {
+      "id": "atlas.pinboard",
+      "version": "1.6.3",
+      "tier": "first",
+      "author": "Atlas",
+      "repo": "itsAtlas-org/Personal-Manager",
+      "commit": "a75395685309aee0ee391bbb292e8335cf3cf8b0",
+      "path": "mods/atlas.pinboard",
+      "unsignedSha256": "a670dcf9114e1f67ee1dbc96c18fac6d4b2bc7277f2d68b7a30eb1ea51ccca83",
+      "licence": "AGPL-3.0-or-later"
+    },
+    {
       "id": "atlas.quotes",
       "version": "1.0.0",
       "tier": "first",
@@ -186,6 +252,28 @@
       "commit": "2fce6cf6a289d74b92c79dce269182082f6b8b4b",
       "path": "mods/atlas.quotes",
       "unsignedSha256": "6eb97cb2f3d73fcf7da14cd39fef576a5df82867b87c74de1fc41dd9ad3c8dee",
+      "licence": "AGPL-3.0-or-later"
+    },
+    {
+      "id": "atlas.quotes",
+      "version": "1.0.1",
+      "tier": "first",
+      "author": "Atlas",
+      "repo": "itsAtlas-org/Personal-Manager",
+      "commit": "a75395685309aee0ee391bbb292e8335cf3cf8b0",
+      "path": "mods/atlas.quotes",
+      "unsignedSha256": "43ed595ec3124827b436ddcf6579ddb8640a776d1cb9ce2385df0e3a893efe1a",
+      "licence": "AGPL-3.0-or-later"
+    },
+    {
+      "id": "atlas.travel",
+      "version": "1.8.1",
+      "tier": "first",
+      "author": "Atlas",
+      "repo": "itsAtlas-org/Personal-Manager",
+      "commit": "a75395685309aee0ee391bbb292e8335cf3cf8b0",
+      "path": "mods/atlas.travel",
+      "unsignedSha256": "4dc62e994873bb1f94b7e1498ce51581ff9c71e8bf78e0156c220fb938e1ce2f",
       "licence": "AGPL-3.0-or-later"
     },
     {
@@ -219,6 +307,17 @@
       "commit": "2fce6cf6a289d74b92c79dce269182082f6b8b4b",
       "path": "mods/atlas.world-map",
       "unsignedSha256": "fc5882f4ae9938940fced3541f88499a58f49da16568fe8d8221103d723f291c",
+      "licence": "AGPL-3.0-or-later"
+    },
+    {
+      "id": "atlas.world-map",
+      "version": "1.7.0",
+      "tier": "first",
+      "author": "Atlas",
+      "repo": "itsAtlas-org/Personal-Manager",
+      "commit": "a75395685309aee0ee391bbb292e8335cf3cf8b0",
+      "path": "mods/atlas.world-map",
+      "unsignedSha256": "a7fcd0ea24cdba923de3363f543ab6438af278f68f05f77f771e72a27192577f",
       "licence": "AGPL-3.0-or-later"
     }
   ]

@@ -40,7 +40,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: itsAtlas-org/Personal-Manager
-          ref: 2fce6cf6a289d74b92c79dce269182082f6b8b4b
+          ref: a75395685309aee0ee391bbb292e8335cf3cf8b0
           path: pm
           sparse-checkout: |
             scripts
