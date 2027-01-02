@@ -75,6 +75,14 @@ export const PERMISSIONS = [
   "documents.pick",
   "people.relations",
   "pictures.save",
+  "files.save",
+  "health.read",
+  "people.pick",
+  "documents.words",
+  "trips.share",
+  "trips.read",
+  "places.read",
+  "places.offer",
 ];
 export const PACKAGE_COMMENT_KEYS = [
   "pmmod",
